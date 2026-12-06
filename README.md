@@ -32,6 +32,10 @@ I contribute fixes to developer tools, POSIX utilities, and agent infrastructure
 ## Products
 
 - [Randevuo](https://randevuo.com.tr/) — A WhatsApp-first appointment assistant for service businesses.
+- [Pickable](https://pickable.yunusardaguney.com) — Evidence-led website readiness and growth reporting for people and AI agents.
+- [Dava Yermisin?](https://dava-yermisin.netlify.app/) — AI-powered Turkish legal risk analysis tool.
+- **OPVIA** — Evidence-based opportunity discovery engine and application co-pilot for university students.
+- **Saha Günlüğü Pro** — Offline-first field engineering & GPS/Total Station tracking app.
 - **Solveny** — Software and AI automation projects.
 
 ---
