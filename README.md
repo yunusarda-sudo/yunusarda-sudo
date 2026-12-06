@@ -12,7 +12,7 @@ I'm an Electrical & Electronics Engineering student at İzmir Kâtip Çelebi Uni
 A deterministic linter and quality benchmark for MCP tool definitions. It checks schemas, estimates token footprint, and suggests fixes without requiring an LLM.
 
 ### [AegisOS](https://github.com/yunusarda-sudo/arda-suite)
-A local-first desktop assistant and bounded agent runtime combining voice interaction, explicit tool permissions, sandboxed execution, and a persistent shared-memory service.
+A distributed, local-first control plane and shared-memory brain that unites separate devices and AI agents under one persistent memory over authenticated MCP — enabling cross-device task delegation with lease-fenced job queues, explicit tool permissions, rootless Podman sandboxes, and a voice-first desktop interface.
 
 ### [handoffstone](https://github.com/yunusarda-sudo/handoffstone)
 A lightweight way to carry decisions, constraints, evidence, and working state between AI agents without losing the reasoning behind them.
