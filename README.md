@@ -12,13 +12,16 @@ Electrical & Electronics Engineering student at İzmir Kâtip Çelebi University
 Deterministic, read-only AI agent-readiness scanner for public websites, APIs, and MCP servers. Ships as a web scanner, a zero-dependency Python CLI and local stdio MCP server (`uvx pickable`), hosted MCP and A2A endpoints, a GitHub Action gate, and client plugins across 12 coding agents.
 
 ### [MCP Benchmark](https://github.com/yunusarda-sudo/mcp-benchmark)
-Deterministic quantitative quality benchmark and linter for Model Context Protocol (MCP) tool definitions. Checks schemas, estimates token footprint, and reports fixes without requiring an LLM.
+Deterministic, zero-LLM quality benchmark for Model Context Protocol (MCP) tool definitions. Includes a schema and security linter, an auto-fixer, and a CI gate (CLI, TypeScript/JS API, GitHub Action with SARIF output), plus a leaderboard synced from the MCP registry.
 
-### [AegisOS](https://github.com/yunusarda-sudo/arda-suite) (`arda-suite`)
-Local-first control plane and shared-memory brain. Unites separate devices and AI agents under one persistent memory over authenticated MCP, with lease-fenced job queues, explicit tool permissions, rootless Podman sandboxes, and a voice-first desktop interface.
+### [ARDA Suite](https://github.com/yunusarda-sudo/arda-suite)
+Local-first agent stack in three parts:
+- `apps/jarvis`: macOS voice assistant and headless Linux/Raspberry Pi daemon.
+- `apps/jarvis/arda`: bounded agent execution runtime with an AUTO/CONFIRM/DENY tool permission policy, lease-fenced Git CAS acceptance, and rootless Podman sandboxes.
+- `services/memory`: standalone mem0 + Qdrant + Ollama shared memory service, served over stdio and loopback bearer-authenticated HTTP MCP.
 
 ### [handoffstone](https://github.com/yunusarda-sudo/handoffstone)
-Portable, verifiable, decision-aware context handoffs. AI agents carry decisions, constraints, evidence, and working state across sessions without losing rationale.
+Stdlib-only Python library and local stdio MCP server (`handoffstone-mcp`) for portable, schema-checked, decision-aware agent context handoffs. Tracks supersession history and evidence locators, fits handoffs to a token budget, and fails closed on secret and scope violations.
 
 ## Open source
 
@@ -34,9 +37,4 @@ Merged upstream fixes in Rust and systems tooling:
 
 ## Products
 
-- [Pickable](https://pickable.dev): Evidence-led AI agent-readiness scanner, CLI, and CI gate.
-- [Randevuo](https://randevuo.com.tr/): WhatsApp-first appointment assistant for service businesses.
-- [Dava Yermisin?](https://dava-yermisin.netlify.app/): AI-powered Turkish legal risk analysis tool.
-- **OPVIA**: Evidence-based opportunity discovery engine and application co-pilot for university students.
-- **Saha Günlüğü Pro**: Offline-first field engineering and GPS/Total Station tracking app.
-- **Solveny**: Software and AI automation projects.
+- [Pickable](https://pickable.dev): Deterministic AI agent-readiness scanner, CLI, and CI gate.
